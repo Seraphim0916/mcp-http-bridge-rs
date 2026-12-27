@@ -1,0 +1,16 @@
+listen = "127.0.0.1:8080"
+allow = "127.0.0.1/32,::1/128"
+token_env = "BRIDGE_BEARER"
+
+[[routes]]
+name = "tools"
+command = "my-mcp-tool"
+args = ["serve"]
+pool = 1
+timeout_ms = 30000
+
+[[routes]]
+name = "relay"
+upstream = "http://127.0.0.1:9200/mcp"
+pool = 4
+timeout_ms = 15000

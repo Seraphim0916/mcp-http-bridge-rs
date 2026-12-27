@@ -1,0 +1,8 @@
+[package]
+name = "mcp-http-bridge-rs"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Configurable HTTP and SSE gateway for local MCP tools"
+
+[dependencies]
